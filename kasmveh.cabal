@@ -96,7 +96,7 @@ library
     , mtl                  ^>=2.3.1
     , nonempty-containers  ^>=0.4
 
-  -- , containers           ^>=0.8
+  -- , containers           ^>=0.8.1
   -- , vector ^>=0.13.2
 
   -- pretty-simple

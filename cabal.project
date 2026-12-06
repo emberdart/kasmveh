@@ -5,5 +5,6 @@ allow-newer: aeson, base, containers, ghc-bignum, template-haskell, QuickCheck
 -- allow metadata revision for pretty to allow deepseq newer
 -- -- allow-newer: deepseq
 -- allow-older: array
-constraints: aeson>=2.3.2
+-- https://github.com/mstksg/nonempty-containers/issues/24
+constraints: aeson>=2.3.2,containers==0.8
 multi-repl: True
